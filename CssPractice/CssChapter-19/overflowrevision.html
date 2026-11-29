@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>overflow revision</title>
+        <style>
+           /* body{
+                display:grid;
+                grid-template-columns:repeat(3,1fr);
+                gap:10px;
+                width:50%;
+            }*/
+            .box{
+                border:solid 2px black;
+                padding:10px;
+                margin:10px;
+                width:200px;
+                height:300px;
+            }
+            .box1{
+                overflow:visible;/* default value content over lap other elements*/
+            }
+            .box2{
+             overflow:hidden;  
+            }
+            .box3{
+                overflow:scroll;
+            }
+            .box4{
+                overflow:auto;
+            }
+            .box5{
+                overflow-x:100px;
+            }
+            .box6{
+                overflow-y:100px;
+            }
+        </style> 
+    </head>
+    <body>
+        <div class="box box1">
+        </div>
+        <div class="box box2">
+
+        </div>
+        <div class="box box3">
+
+        </div>
+        <div class="box box4">
+
+        </div>
+        <div class="box box5">
+
+        </div>
+        <div class="box box6">
+            aaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+            bbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            ccccccccccccccccccccccccccccc
+            ddddddddddddddddddddddddddddd
+            eeeeeeeeeeeeeeeeeeeeeeeeeeeee
+            fffffffffffffffffffffffffffff
+            ggggggggggggggggggggggggggggg
+            hhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+            iiiiiiiiiiiiiiiiiiiiiiiiiiiii
+            jjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+            kkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+            lllllllllllllllllllllllllllll
+            mmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+            nnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+            ooooooooooooooooooooooooooooo
+            ppppppppppppppppppppppppppppp
+            qqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+        <div>
+    </body>
+</html>
