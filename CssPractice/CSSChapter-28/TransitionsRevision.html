@@ -5,12 +5,78 @@
       <style>
         .container{
             display:grid;
-            grid-template-columns:repeat(4,1fr);
+            grid-template-columns:repeat(3,1fr);
             gap:10px;
         }
         .box{
             border:solid 2px blueviolet;
             padding:10px;
+        }
+        .box1{
+            transition-property:background-color;
+            transition-duration:10s;
+            transition-timing-function:ease-in;
+            transition-delay:1s;
+        }
+        .box1:hover{
+            background-color:red;
+            font-size:32px;
+            border-radius:50%;
+        }
+        .box2{
+            transition-property:background-color,width,height;
+            transition-duration:10s;
+            transition-timing-function:ease-out;
+            transition-delay:1s;
+        }
+        .box2:hover{
+            background-color: aqua;
+            width:100px;
+            height:100px;
+        }
+        .box3{
+            transition-property:all;
+        }
+        .box3:hover{
+            background-color:yellow;
+            font-size:32px;
+            border-radius:35%;
+            width:100px;
+            height:100px;
+        }
+         .box4{
+            transition-property:all;
+            transition-duration:15s;
+            transition-timing-function:ease;
+        }
+        .box4:hover{
+            background-color:pink;
+            font-size:32px;
+            border-radius:35%;
+            width:100px;
+            height:100px;
+            color:blue;
+        }
+         .box5{
+            transition-property:all;
+            transition-duration:15s;
+            transition-timing-function:linear;
+            transition-delay:1s;
+        }
+        .box5:hover{
+            background-color:blue;
+            font-size:32px;
+            border-radius:35%;
+            width:100px;
+            height:100px;
+            color:plum;
+        }
+        .box6{
+            transition-property:background-color;
+            transition-duration:5s;
+        }
+        .box6:hover{
+            background-color: brown;
         }
       </style>
     </head>
@@ -22,8 +88,7 @@
             <div class="box box4">box4</div>
             <div class="box box5">box5</div>
             <div class="box box6">box6</div>
-            <div class="box box7">box7</div>
-            <div class="box box8">box8</div>
+            
         </div>
     </body>
 </html>
