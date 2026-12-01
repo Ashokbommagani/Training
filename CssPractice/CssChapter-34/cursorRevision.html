@@ -6,11 +6,56 @@
             .container{
                 display:grid;
                 grid-template-columns:repeat(4,1fr);
+                grid-template-rows:repeat(3,200px);
                 gap:10px;
             }
-            .box,p{
+            .box{
                 border:solid 2px blue;
                 padding:10px;
+            }
+            p{
+                border:solid 2px red;
+                height:50px;
+                width:50px;
+            }
+            .box1>p{
+                cursor: pointer;
+            }
+            .box2>p{
+                cursor:crosshair;
+            }
+            .box3>p{
+                cursor:wait;
+            }
+            .box4>p{
+                cursor:not-allowed;
+            }
+            .box5>p{
+                cursor:help;
+            }
+            .box6>p{
+                cursor:move;
+            }
+            .box7>p{
+                cursor:text;
+            }
+            .box8>p{
+                cursor:grab;
+            }
+             .box9>p{
+                cursor:grabbing;
+            }
+            .box10>p{
+                cursor:zoom-in;
+            }
+             .box11>p{
+                cursor:zoom-out;
+            }
+            .box12>p{
+                cursor: pointer;
+            }
+            .box13>p{
+                cursor:hide;
             }
         </style>   
     </head>
@@ -27,7 +72,8 @@
             <div class="box box9"><p>box9</p></div>
             <div class="box box10"><p>box10</p></div>
             <div class="box box11"><p>box11</p></div>
-            <div class="box box11"><p>box12</p></div>
+            <div class="box box12"><p>box12</p></div>
+            <div class="box box13"><p>box13</p></div>
         </div>
     </body>
 </html>
