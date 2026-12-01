@@ -8,28 +8,32 @@
             grid-template-columns:repeat(3,1fr);
             gap:10px;
         }
-        .box{
+        .box,p{
             border:solid 2px blueviolet;
             padding:10px;
         }
-        .box1{
-            transition-property:background-color;
-            transition-duration:10s;
-            transition-timing-function:ease-in;
-            transition-delay:1s;
+        p{
+            height:50px;
+            width:50px;
         }
-        .box1:hover{
+         p{
+            transform:transition-property;
+            transition-duration:10s;
+            
+        }
+        .box1>p:hover{
             background-color:red;
             font-size:32px;
             border-radius:50%;
         }
         .box2{
+            transform:transition-property;
             transition-property:background-color,width,height;
             transition-duration:10s;
             transition-timing-function:ease-out;
             transition-delay:1s;
         }
-        .box2:hover{
+        .box2 p:hover{
             background-color: aqua;
             width:100px;
             height:100px;
@@ -37,7 +41,7 @@
         .box3{
             transition-property:all;
         }
-        .box3:hover{
+        .box3>p:hover{
             background-color:yellow;
             font-size:32px;
             border-radius:35%;
@@ -49,7 +53,7 @@
             transition-duration:15s;
             transition-timing-function:ease;
         }
-        .box4:hover{
+        .box4>p:hover{
             background-color:pink;
             font-size:32px;
             border-radius:35%;
@@ -57,13 +61,14 @@
             height:100px;
             color:blue;
         }
-         .box5{
-            transition-property:all;
+         .box5>p{
+           transform:transition-property;
+            transition-property:background-color;
             transition-duration:15s;
             transition-timing-function:linear;
             transition-delay:1s;
         }
-        .box5:hover{
+        .box5>p:hover{
             background-color:blue;
             font-size:32px;
             border-radius:35%;
@@ -72,24 +77,25 @@
             color:plum;
         }
         .box6{
+            transform:transition-property;
             transition-property:background-color;
             transition-duration:15s;
             transition-timing-function:linear;
             transition-delay:1s;
         }
-        .box6:hover{
+        .box6>p:hover{
             background-color: brown;
         }
       </style>
     </head>
     <body>
         <div class="container">
-            <div class="box box1">box1</div>
-            <div class="box box2">box2</div>
-            <div class="box box3">box3</div>
-            <div class="box box4">box4</div>
-            <div class="box box5">box5</div>
-            <div class="box box6">box6</div>
+            <div class="box box1"><p>box1</p></div>
+            <div class="box box2"><p>box2</p></div>
+            <div class="box box3"><p>box3</p></div>
+            <div class="box box4"><p>box4</p></div>
+            <div class="box box5"><p>box5</p></div>
+            <div class="box box6"><p>box6</p></div>
         </div>
     </body>
 </html>
