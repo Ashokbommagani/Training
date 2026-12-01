@@ -5,19 +5,15 @@
       <style>
         .container{
             display:grid;
-            grid-template-columns:repeat(4,1fr);
+            grid-template-columns:repeat(3,1fr);
             gap:10px;
         }
         .box{
             border:solid 2px blueviolet;
             padding:10px;
         }
-        img{
-            height:20px;
-            width:20px;
-        }
         p{
-             border:solid 2px blueviolet;
+            border:solid 2px blueviolet;
             padding:10px;
             width:20px;
         }
@@ -40,20 +36,41 @@
             transform: rotate(45deg);
             transform-origin: top right;
         }
-        
-        
+         img{
+            height:100px;
+            width:100px;
+            transition:transform(0.5s);
+        }
+        img:hover{
+            transform:scale(2);
+        }
+        .box8 p{
+            width:30px;
+            height:30px;
+        }
+        .box8 p:hover{
+            transform: skew(20deg);
+        }
+        .box9 p{
+            width:30px;
+            height:30px;
+        }
+        .box9 p:hover{
+            transform:translate(50px,20px) rotate(45deg) scale(1.5);
+        }
       </style>
     </head>
     <body>
         <div class="container">
-             <div class="box box1"><p>box1</p></div>
+            <div class="box box1"><p>box1</p></div>
             <div class="box box2"><p>box2</p></div>
             <div class="box box3"><p>box3</p></div>
             <div class="box box4"><p>box4</p></div>
             <div class="box box5"><p>box5</p></div>
             <div class="box box6"><p>box6</p></div>
-            <div class="box box7"><p><img src="ganesh.jpg" alt="lord ganesh"/></p></div>
-            <div class="box box8"><p>box8</p></div>
-        </div>
+            <div class="box box7"><img src="ganesh.jpg" alt="lord ganesh"/></div>
+           <div class="box box8"><p>box8</p></div>
+           <div class="box box9"><p>box9</p></div>
     </body>
 </html>
+        
