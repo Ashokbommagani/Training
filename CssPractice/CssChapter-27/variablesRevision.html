@@ -1,36 +1,58 @@
 <!DOCTYPE html>
 <html>
     <head>
-      <title></title>
+      <title>variables revision</title>
       <style>
-
         .container{
             display:grid;
-            grid-template-columns:repeat(4,1fr);
+            grid-template-columns:repeat(3,1fr);
             grid-template-rows:repeat(8,100px);
             gap:10px;
         }
-        .box{
+        .box p{
             border:solid 2px green;
             padding:10px;
+        }
+        p{
+            height:20px;
+            width:20px;
         }
         :root{
             --primary-color:blue;
             --font-size:18px;
             --spacing:20px;
+            --secondary-color:purple;
         }
+        .box{
+            background-color:var(--primary-color);
+        }
+        .container{
+            --box-color:purple;
+        }
+        .box1{
+            --secondary-color:orangered;
+        }
+        .box1 p{
+            background-color:var(--secondary-color);
+        }
+        .box2 p{
+            background-color:var(--secondary-color);
+        }
+        .box3 P{
+            background-color:var(--prymary-color,green);
+
+        }
+
       </style>
     </head>
     <body>
         <div class="container">
-            <div class="box box1">box1</div>
-            <div class="box box2">box2</div>
-            <div class="box box3">box3</div>
-            <div class="box box4">box4</div>
-            <div class="box box5">box5</div>
-            <div class="box box6">box6</div>
-            <div class="box box7">box7</div>
-            <div class="box box8">box8</div>
+            <div class="box box1"><p>box1</p></div>
+            <div class="box box2"><p>box2</p></div>
+            <div class="box box3"><p>box3</p></div>
+            <div class="box box4"><p>box3</p></div>
+            <div class="box box5"><p>box3</p></div>
+            <div class="box box6"><p>box3</p></div>
         </div>
     </body>
 </html>
