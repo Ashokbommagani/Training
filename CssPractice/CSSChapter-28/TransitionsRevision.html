@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html>
     <head>
-      <title></title>
+      <title>TransitionsRevision</title>
       <style>
         .container{
             display:grid;
             grid-template-columns:repeat(3,1fr);
             gap:10px;
+            grid-template-rows: repeat(3, 250px);
         }
         .box,p{
             border:solid 2px blueviolet;
@@ -16,18 +17,12 @@
             height:50px;
             width:50px;
         }
-         p{
-            transform:transition-property;
-            transition-duration:10s;
-            
-        }
         .box1>p:hover{
             background-color:red;
             font-size:32px;
             border-radius:50%;
         }
         .box2{
-            transform:transition-property;
             transition-property:background-color,width,height;
             transition-duration:10s;
             transition-timing-function:ease-out;
@@ -62,7 +57,6 @@
             color:blue;
         }
          .box5>p{
-           transform:transition-property;
             transition-property:background-color;
             transition-duration:15s;
             transition-timing-function:linear;
