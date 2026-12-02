@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>objectfitRevision</title>
+        <style>
+            .container{
+                display:grid;
+                grid-template-columns:repeat(3,1fr);
+                grid-template-rows:(15,600px);
+                gap:20px;
+            }
+            .box{
+                border:solid 2px green;
+                padding:10px;
+            }
+            img{
+                height:300px;
+                width:300px;
+                border:solid 2px purple;
+                padding:10px;
+            }
+            .box1>img{
+                object-fit:fill;
+
+            }
+            .box2>img{
+                 object-fit:fill;
+
+            }
+            .box3>img{
+                 object-fit:fill;
+
+            }
+            .box4>img{
+                 object-fit:cover;
+
+            }
+            .box5>img{
+                 object-fit:cover;
+
+            }
+            .box6>img{
+                 object-fit:cover;
+
+            }
+            .box7>img{
+                 object-fit:contain;
+
+            }
+            .box8>img{
+                 object-fit:contain;
+
+            }
+            .box9>img{
+                 object-fit:contain;
+
+            }
+            .box10>img{
+                 object-fit:scale-down;
+
+            }
+            .box11>img{
+                 object-fit:scale-down;
+
+            }
+            .box12>img{
+                 object-fit:scale-down;
+
+            }
+            .box13>img{
+                 object-fit:none;
+
+            }
+            .box14>img{
+                 object-fit:none;
+
+            }
+            .box15>img{
+                object-fit:none;
+
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="box box1"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box2"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box3"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box4"> <img src="nature.jpg" alt="nature" /> </div>
+            <div class="box box5"> <img src="nature.jpg" alt="nature" />  </div>
+            <div class="box box6"> <img src="nature.jpg" alt="nature" /> </div>
+            <div class="box box7"> <img src="animal.jpg" alt="wild animal" />  </div>
+            <div class="box box8"> <img src="animal.jpg" alt="wild animal" /> </div>
+            <div class="box box9"> <img src="animal.jpg" alt="wild animal" />  </div>
+            <div class="box box10"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box11"> <img src="100.jpg" alt="100" />  </div>
+            <div class="box box12"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box13"> <img src="nature.jpg" alt="nature" /> </div>
+            <div class="box box14"> <img src="nature.jpg" alt="nature" />  </div>
+            <div class="box box15"> <img src="nature.jpg" alt="nature" /> </div>
+        </div>
+</html>
