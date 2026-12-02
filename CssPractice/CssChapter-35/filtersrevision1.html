@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FiltersRevision</title>
+        <style>
+            .container{
+                display:grid;
+                grid-template-columns:repeat(3,1fr);
+                grid-template-rows:(7,500px);
+                gap:10px;
+            }
+            .box{
+                border:solid 2px blue;
+                padding:10px;
+                margin:10px;
+            }
+            img{
+                border:solid 2px orangered;
+               padding:30px:
+                height:300px;
+                width:300px;
+            }
+            .box1>img{
+                filter:blur(0px);
+            }
+            .box2>img{
+                filter:blur(2px);
+            }
+            .box3>img{
+                filter:blur(5px);
+            }
+            .box4>img{
+                filter:brightness(20%);
+            }
+             .box5>img{
+                filter:brightness(700%);
+            }
+            .box6>img{
+                filter:brightness(150%);
+            }
+            .box7>img{
+                filter:contrast(50%);
+            }
+            .box8>img{
+                filter:contrast(100%);
+            }
+            .box9>img{
+                filter:contrast(250%);
+            }
+            .box10>img{
+                filter:grayscale(0%);
+            }
+            .box11>img{
+                filter:grayscale(50%);
+            }
+            .box12>img{
+                filter:grayscale(100%);
+            }
+            .box13>img{
+                filter:drop-shadow(5px 5px 0px gray);
+            }
+             .box14>img{
+                filter:drop-shadow(-5px -5px 1px blue);
+            }
+             .box15>img{
+                filter:drop-shadow(5px -5px 2px yellow);
+            }
+            .box16>img{
+                filter:opacity(0%);
+            }
+            .box17>img{
+                filter:opacity(50%);
+            }
+            .box18>img{
+                filter:opacity(100%);
+            }
+            .box19>img{
+                filter:sepia(0%);
+            }
+             .box20>img{
+                filter:sepia(50%);
+            }
+             .box21>img{
+                filter:sepia(100%);
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="box box1"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box2"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box3"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box4"> <img src="nature.jpg" alt="nature" /> </div>
+            <div class="box box5"> <img src="nature.jpg" alt="nature" />  </div>
+            <div class="box box6"> <img src="nature.jpg" alt="nature" /> </div>
+            <div class="box box7"> <img src="animal.jpg.jpeg" alt="wild animal" />  </div>
+            <div class="box box8"> <img src="animal.jpg.jpeg" alt="wild animal" /> </div>
+            <div class="box box9"> <img src="animal.jpg.jpeg" alt="wild animal" />  </div>
+            <div class="box box10"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box11"> <img src="100.jpg" alt="100" />  </div>
+            <div class="box box12"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box13"> <img src="nature.jpg.jpeg" alt="nature" /> </div>
+            <div class="box box14"> <img src="nature.jpg.jpeg" alt="nature" />  </div>
+            <div class="box box15"> <img src="nature.jpg.jpeg" alt="nature" /> </div>
+            <div class="box box16"> <img src="animal.jpg.jpeg" alt="wild animal" />  </div>
+            <div class="box box17"> <img src="animal.jpg.jpeg" alt="wild animal" />  </div>
+            <div class="box box18"> <img src="animal.jpg.jpeg" alt="wild animal" /> </div>
+            <div class="box box19"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box20"> <img src="100.jpg" alt="100" /> </div>
+            <div class="box box21"> <img src="100.jpg" alt="100" /> </div>
+        </div>
+    </body>
+</html>
