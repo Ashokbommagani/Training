@@ -7,7 +7,7 @@
             display:grid;
             grid-template-columns:repeat(3,1fr);
             gap:10px;
-            grid-template-rows: repeat(3, 250px);
+            grid-template-rows: repeat(2, 350px);
         }
         .box,p{
             border:solid 2px blueviolet;
@@ -17,9 +17,17 @@
             height:50px;
             width:50px;
         }
+        .box1>p{
+            transition-property:all;
+            transition-duration:5s;
+            transition-timing-function:ease;
+            }
         .box1>p:hover{
+
+            transform:scale(2);
+            rotate:(45deg);
+            transform:translateX(50px);
             background-color:red;
-            font-size:32px;
             border-radius:50%;
         }
         .box2{
