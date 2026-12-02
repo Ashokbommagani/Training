@@ -23,14 +23,13 @@
             transition-timing-function:ease;
             }
         .box1>p:hover{
-
             transform:scale(2);
             rotate:(45deg);
             transform:translateX(50px);
             background-color:red;
             border-radius:50%;
         }
-        .box2{
+        .box2>p{
             transition-property:background-color,width,height;
             transition-duration:10s;
             transition-timing-function:ease-out;
@@ -41,10 +40,16 @@
             width:100px;
             height:100px;
         }
-        .box3{
+        .box3>p{
+            transition-property:transform;
             transition-property:all;
+            transition-duration:10s;
         }
         .box3>p:hover{
+            transform:scale(2);
+            rotate:(45deg);
+            transform:translateX(50px);
+            border-radius:50%;
             background-color:yellow;
             font-size:32px;
             border-radius:35%;
