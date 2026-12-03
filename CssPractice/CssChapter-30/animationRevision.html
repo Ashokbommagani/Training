@@ -1,51 +1,181 @@
 <html>
   <head>
-     <title> css animations </title>
-	 <style>
-	    @keyframes a1{
-           0%{
-              transform: rotate(0deg);;
-              background-color:red;
-           }
-		  
-            30%{
-            
-              transform: rotate(90deg);;
-              background-color:orange;
+        <title> css animationsRevision </title>
+	    <style>
+            .container{
+                display:grid;
+                grid-template-columns:repeat(2,1fr);
+                grid-template-rows:repeat(600px,6);
+                gap:20px;
             }
-            
-             60%{
-            
-              transform: rotate(180deg);
-              background-color:pink;
+            .box{
+                border:solid 2px black;
+                padding:10px;
             }
-		   
-		   100%{
-		   
-		      transform: rotate(360deg);
-                background-color:yellow;
-		   }
-		}
-	    
-		.box{
-		   border: solid 1px black;
-		   padding: 10px;
-           animation-name: a1;
-		   animation-duration: 10s;
-           animation-iteration-count: 5;
-           width: 100px;
-           height:100px;
-           animation-play-state: running;
-           animation-timing-function: linear;
-		}
-        
-        .box:hover{
-           animation-play-state: paused;
-        }
-	 
-	 </style>	 
-  </head>
-  <body>
-      <div class="box"> Box </div>
-  </body>
+            p{
+              border:solid 2px blue;
+              padding:10px;
+              height:100px;
+              width:100px;
+            }
+            img{
+                height:100px;
+                width:100px;
+            }
+	        @keyframes a1{
+                0%{
+                    transform: rotate(0deg);;
+                    background-color:red;
+                }
+                30%{
+            
+                    transform: rotate(90deg);;
+                    background-color:orange;
+                }
+                60%{
+                    transform: rotate(180deg);
+                    background-color:pink;
+                }   
+		        100%{	   
+		            transform: rotate(360deg);
+                    background-color:yellow;
+		        }
+            }
+        	.box1>p{
+		            animation-name: a1;
+		            animation-duration: 10s;
+                    animation-iteration-count: 5;
+                    width: 100px;
+                    height:100px;
+                    animation-play-state: running;
+                    animation-timing-function: linear;
+                    animation-delay:0s;
+                    animation-direction: normal;
+		        }
+                .box1>p:hover{
+                    animation-play-state: paused;
+                }
+            @keyframes moveBox1{
+                from{
+                    transform: translateX(0);
+                }
+                to{
+                    transform:translateX(200px);
+                }
+            }
+            .box2>p{
+		        animation-name:moveBox1;
+		        animation-duration: 10s;
+                animation-iteration-count: 5;
+                width: 100px;
+                height:100px;
+                animation-play-state: running;
+                animation-timing-function:ease;
+                animation-delay:1s;
+                animation-direction:reverse;
+	        }
+            .box2>p:hover{
+                animation-play-state: paused;
+            }
+             
+            @keyframes moveBox2{
+                from{
+                    transform: translateY(0);
+                }
+                to{
+                    transform:translateY(200px);
+                }
+            }
+            .box3>p{
+		        animation-name:moveBox2;
+		        animation-duration: 10s;
+                animation-iteration-count:infinite;
+                width: 100px;
+                height:100px;
+                animation-play-state:running;
+                animation-timing-function:ease-in;
+                animation-direction: alternate;
+	        }
+            .box3>p:hover{
+                animation-play-state: paused;
+            }
+        @keyframes moveBox3{
+                from{
+                    transform: translateY(0);
+                }
+                to{
+                    transform:translateY(-200px);
+                }
+            }
+            .box4>p{
+		        animation-name:moveBox3;
+		        animation-duration: 10s;
+                animation-iteration-count:infinite;
+                width: 100px;
+                height:100px;
+                animation-play-state:running;
+                animation-timing-function:ease-out;
+                animation-delay:0s;
+                animation-direction:alternate-reverse;
+	        }
+            .box4>p:hover{
+                animation-play-state:paused;
+            }
+            @keyframes moveBox4{
+                from{
+                    transform: translateX(0);
+                }
+                to{
+                    transform:translateX(-200px);
+                }
+            }
+            .box5>p{
+		        animation-name:moveBox4;
+		        animation-duration: 10s;
+                animation-iteration-count: 5;
+                width: 100px;
+                height:100px;
+                animation-play-state: running;
+                animation-timing-function:ease;
+                animation-delay:1s;
+                animation-direction:normal;
+	        }
+            .box5>p:hover{
+                animation-play-state: paused;
+            }
+            @keyframes moveBox5{
+                from{
+                    transform: translateX(0);
+                }
+                to{
+                    transform:translateX(200px);
+                    transform:scale(2);
+                }
+            }
+            .box6>p{
+		        animation-name:moveBox5;
+		        animation-duration: 10s;
+                animation-iteration-count: 5;
+                width: 100px;
+                height:100px;
+                animation-play-state: running;
+                animation-timing-function:ease;
+                animation-delay:1s;
+                animation-direction:normal;
+	        }
+            .box6>p:hover{
+                animation-play-state: paused;
+            }
+	    </style>	 
+    </head>
+    <body>
+        <div class="container">
+            <div class="box box1"><p>box1</p>  </div>
+            <div class="box box2"><p>box2</p> </div>
+            <div class="box box3"><p>box3</p> </div>
+            <div class="box box4"><p>box4</p> </div>
+            <div class="box box5"><p>box5</p></div>
+            <div class="box box6"><p><img src="mountain.jpg" alt="mountain photo"></p> </div>
+        </div>
+    </body>
 </html>
