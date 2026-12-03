@@ -1,37 +1,51 @@
-<!DOCTYPE html>
 <html>
-    <head>
-        <title>AnimationsRevision</title>
-        <style>
-            .container{
-                display:grid;
-                grid-template-columns:repeat(3,1fr);
-                grid-template-rows:repeat(7,400px);
-                gap:10px;
+  <head>
+     <title> css animations </title>
+	 <style>
+	    @keyframes a1{
+           0%{
+              transform: rotate(0deg);;
+              background-color:red;
+           }
+		  
+            30%{
+            
+              transform: rotate(90deg);;
+              background-color:orange;
             }
-            .box{
-                border:solid 2px brown;
-                padding:10px;
-                margin:10px;
+            
+             60%{
+            
+              transform: rotate(180deg);
+              background-color:pink;
             }
-            p{
-                border:solid 2px purple;
-                padding:10px;
-                height:100px;
-                width:100px;
-            }
-            .box>p{
-
-            }
-        </style>
-    </head>
-    <body>
-        <div class="container">
-            <div class="box box1"><p></p></div>
-            <div class="box box2"><p></p></div>
-            <div class="box box3"><p></p></div>
-            <div class="box box4"><p></p></div>
-            <div class="box box5"><p></p></div>
-            <div class="box box6"><p></p></div>
-            <div class="box box7"><p></p></div>
+		   
+		   100%{
+		   
+		      transform: rotate(360deg);
+                background-color:yellow;
+		   }
+		}
+	    
+		.box{
+		   border: solid 1px black;
+		   padding: 10px;
+           animation-name: a1;
+		   animation-duration: 10s;
+           animation-iteration-count: 5;
+           width: 100px;
+           height:100px;
+           animation-play-state: running;
+           animation-timing-function: linear;
+		}
+        
+        .box:hover{
+           animation-play-state: paused;
+        }
+	 
+	 </style>	 
+  </head>
+  <body>
+      <div class="box"> Box </div>
+  </body>
 </html>
