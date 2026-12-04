@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-      <title></title>
+      <title>transform revision</title>
       <style>
         .container{
             display:grid;
@@ -17,16 +17,36 @@
             padding:10px;
             width:20px;
         }
-        .box1 p{
+        .box1>p{
+            transition-property:transform;
+            transition-duration:5s;
+            transition-timing-function:ease;
+        }
+        .box1>p:hover{
             transform: rotate(45deg);
         }
-        .box2 p{
+        .box2>p{
+            transition-property:transform;
+            transition-duration:5s;
+            transition-timing-function:ease;
+        }
+        .box2>p:hover{
             transform:translateX(50px);
             }
-        .box3 p{
+        .box3>p{
+            transition-property:transform;
+            transition-duration:5s;
+            transition-timing-function:ease;
+        }
+        .box3>p:hover{
             transform:translateX(-50px);
         }
-        .box4 p{
+        .box4>P{
+        transition-property:transform;
+        transition-duration:5s;
+        transition-timing-function:ease;
+        }
+        .box4>p:hover{
             transform:translateY(50px);
         }
         .box5 p{
