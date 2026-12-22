@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSSOverride Bootstrap Styles Example</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+       <style>
+        .bg{
+            background-color:purple !important;
+            font-size:100px;
+        }
+       </style>
+       <link href="override.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container border border- border-5 border-success m-0">
+            <div class="box box1 border border-primary border-3 p-3 w-25 gap-1"><h1 style="color:purple;">Box1</h1></div>
+            <div class="box box2 bg  border border-primary border-3 p-3 w-25 bg-info">Box2</div>
+            <div class="box box3 border border-primary border-3 p-3 w-25 custom">Box3</div>
+            <div class="box box4 border border-primary border-3 p-3 w-25 custom">Box4</div>
+            <div class="box box5 border border-primary border-3 p-3 w-25 custom">Box5</div>
+            <div class="box box6 border border-primary border-3 p-3 w-25 custom">Box6</div>
+        </div>
+    </body>
+</html>
